@@ -6,7 +6,7 @@ Carlos · DevOps / DevSecOps · Cloud · Kubernetes · Python/Django
 
 | Proyecto | Descripción | Stack | Código |
 |---|---|---|---|
-| [Agro Alerta App](proyectos/agro-alerta-app.md) | _Pendiente_ | _Pendiente_ | [Repositorio](https://github.com/CARLOSPH36/agro-alerta-app) |
+| [Alerta Agro](proyectos/agro-alerta-app.md) | PWA en producción de alerta temprana de precios y marketplace para agricultores de Ica. | React, TypeScript, AWS serverless (Lambda, API Gateway, DynamoDB, Cognito), Vercel | [Demo](https://agro-alerta-app.vercel.app/) · [Repositorio](https://github.com/CARLOSPH36/agro-alerta-app) |
 | [CalcuEmprende](proyectos/calcu-emprende.md) | Calculadora financiera para emprendedores (flujo de caja, VAN y TIR). Llegó a producción con cerca de 500 usuarios. | React, Django, FastAPI, Docker, AWS, GitHub Actions | Privado (Datablitz) |
 
 ## Contacto
