@@ -20,7 +20,7 @@ La información existe (el mercado mayorista publica más de 30 productos al dí
 ## Solución
 
 - **Precios al instante:** precio actual del día, comparación histórica y referencia internacional.
-- **Alertas automáticas:** semáforo verde, amarillo y rojo, y notificaciones push cuando el precio cae bruscamente.
+- **Alertas automáticas:** semáforo verde, amarillo y rojo, y alertas por correo cuando el precio cae bruscamente.
 - **Marketplace:** el agricultor publica su cosecha y el comprador lo contacta directo por WhatsApp.
 - **Calculadora de ingresos** y gestión de catálogo.
 - **Web progresiva (PWA):** responsive, con modo offline y acceso por roles.
@@ -37,7 +37,7 @@ Flujo principal: **Frontend PWA → API Gateway → AWS Lambda → DynamoDB**
 | DynamoDB | Usuarios, precios y ofertas |
 | Amazon Cognito | Registro, autenticación y roles |
 | EventBridge + ETL | Descarga diaria de precios del mercado mayorista y de la FAO |
-| SNS + Firebase Cloud Messaging | Alertas push al celular |
+| Amazon SES | Alertas por correo electrónico |
 | Vercel | Hosting del frontend |
 
 Sin servidores que administrar y con costos mínimos gracias a la capa gratuita de AWS.
